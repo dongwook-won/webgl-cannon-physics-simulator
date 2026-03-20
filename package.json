@@ -1,0 +1,21 @@
+{
+  "name": "webgl-cannon-physics-simulator",
+  "version": "1.0.0",
+  "description": "Real-time WebGL2 cannon physics simulation with Three.js, elastic collision detection, and scene graph-based 3D rendering",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "serve": "npx serve . -p 3000"
+  },
+  "keywords": [
+    "webgl",
+    "threejs",
+    "physics",
+    "simulation",
+    "3d",
+    "cannon",
+    "computer-graphics"
+  ],
+  "license": "MIT",
+  "private": true
+}
